@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Creative Reklama Landing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style333.css">
+    <link rel="stylesheet" href="java.js">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <h1 class="logo">BrandX</h1>
+    <button id="scrollBtn" class="btn">Buyurtma berish</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Biznesingizni <span>Yangi Darajaga</span> Chiqaramiz</h2>
+    <p>Reklama • Marketing • Kreativ dizayn</p>
+    <button class="btn btn-big" onclick="openModal()">Bepul konsultatsiya</button>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="box">🚀 Tez natija</div>
+    <div class="box">🎯 Aniq auditoriya</div>
+    <div class="box">💡 Kreativ yondashuv</div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <h2>Xizmatlarimiz</h2>
+    <div class="cards">
+        <div class="card">Landing Page</div>
+        <div class="card">Target Reklama</div>
+        <div class="card">SMM</div>
+        <div class="card">Brending</div>
+    </div>
+</section>
+
+<!-- MODAL FORM -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <h3>Biz bilan bog‘laning</h3>
+        <input type="text" id="name" placeholder="Ismingiz">
+        <input type="tel" id="phone" placeholder="Telefon raqam">
+        <button class="btn" onclick="submitForm()">Yuborish</button>
+        <p id="msg"></p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 BrandX | Creative Agency</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
